@@ -1,0 +1,21 @@
+Incident_ID,Subsystem,Symptoms,Cause,Corrective_Action,Preventive_Action
+BAT-001,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-002,Battery,Position drifted by 10 meters,Multipath interference,Relocate GPS module,Avoid metallic obstructions
+BAT-003,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-004,Battery,RTL mode activated unexpectedly,GNSS signal blockage,Move to open environment,Check satellite visibility
+BAT-005,Battery,Compass variance warning,Magnetic interference,Recalibrate compass,Keep GPS away from power cables
+BAT-006,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-007,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-008,Battery,Compass variance warning,Magnetic interference,Recalibrate compass,Keep GPS away from power cables
+BAT-009,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-010,Battery,Compass variance warning,Magnetic interference,Recalibrate compass,Keep GPS away from power cables
+BAT-011,Battery,Compass variance warning,Magnetic interference,Recalibrate compass,Keep GPS away from power cables
+BAT-012,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-013,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-014,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-015,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-016,Battery,RTL mode activated unexpectedly,GNSS signal blockage,Move to open environment,Check satellite visibility
+BAT-017,Battery,Satellite count dropped from 15 to 4,Loose antenna connector,Reconnect antenna cable,Inspect connectors every 25 flights
+BAT-018,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-019,Battery,No satellites detected,Disconnected GPS cable,Reconnect cable,Secure cable using clamps
+BAT-020,Battery,RTL mode activated unexpectedly,GNSS signal blockage,Move to open environment,Check satellite visibility

@@ -1,0 +1,21 @@
+Incident_ID,Subsystem,Symptoms,Cause,Corrective_Action,Preventive_Action
+BAT-001,Battery,Intermittent communication loss,Damaged coaxial cable,Replace coaxial cable,Inspect cable every 50 flights
+BAT-002,Battery,Telemetry disconnected mid-flight,Loose telemetry cable,Reconnect cable,Check cable connections
+BAT-003,Battery,RSSI dropped below threshold,Damaged antenna,Replace antenna,Inspect antenna every 30 flights
+BAT-004,Battery,Ground station lost connection,Telemetry module overheating,Replace telemetry module,Monitor module temperature
+BAT-005,Battery,Ground station lost connection,Telemetry module overheating,Replace telemetry module,Monitor module temperature
+BAT-006,Battery,Ground station lost connection,Telemetry module overheating,Replace telemetry module,Monitor module temperature
+BAT-007,Battery,Intermittent communication loss,Damaged coaxial cable,Replace coaxial cable,Inspect cable every 50 flights
+BAT-008,Battery,Packet loss exceeded 40%,RF interference,Change communication channel,Perform spectrum analysis
+BAT-009,Battery,Delayed command response,Weak radio signal,Increase transmission power,Verify antenna alignment
+BAT-010,Battery,Telemetry disconnected mid-flight,Loose telemetry cable,Reconnect cable,Check cable connections
+BAT-011,Battery,Delayed command response,Weak radio signal,Increase transmission power,Verify antenna alignment
+BAT-012,Battery,Intermittent communication loss,Damaged coaxial cable,Replace coaxial cable,Inspect cable every 50 flights
+BAT-013,Battery,Ground station lost connection,Telemetry module overheating,Replace telemetry module,Monitor module temperature
+BAT-014,Battery,Intermittent communication loss,Damaged coaxial cable,Replace coaxial cable,Inspect cable every 50 flights
+BAT-015,Battery,Delayed command response,Weak radio signal,Increase transmission power,Verify antenna alignment
+BAT-016,Battery,Delayed command response,Weak radio signal,Increase transmission power,Verify antenna alignment
+BAT-017,Battery,Delayed command response,Weak radio signal,Increase transmission power,Verify antenna alignment
+BAT-018,Battery,RSSI dropped below threshold,Damaged antenna,Replace antenna,Inspect antenna every 30 flights
+BAT-019,Battery,RSSI dropped below threshold,Damaged antenna,Replace antenna,Inspect antenna every 30 flights
+BAT-020,Battery,Packet loss exceeded 40%,RF interference,Change communication channel,Perform spectrum analysis

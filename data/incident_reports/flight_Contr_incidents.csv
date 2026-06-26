@@ -1,0 +1,21 @@
+Incident_ID,Subsystem,Symptoms,Cause,Corrective_Action,Preventive_Action
+BAT-001,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly
+BAT-002,Battery,EKF divergence warning,IMU calibration error,Recalibrate IMU,Calibrate every 100 flights
+BAT-003,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly
+BAT-004,Battery,Sensor timeout detected,Loose connector,Reconnect sensor cable,Inspect connectors periodically
+BAT-005,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly
+BAT-006,Battery,Compass variance warning,Magnetic interference,Relocate compass,Keep electronics away from compass
+BAT-007,Battery,EKF divergence warning,IMU calibration error,Recalibrate IMU,Calibrate every 100 flights
+BAT-008,Battery,Sensor timeout detected,Loose connector,Reconnect sensor cable,Inspect connectors periodically
+BAT-009,Battery,EKF divergence warning,IMU calibration error,Recalibrate IMU,Calibrate every 100 flights
+BAT-010,Battery,Compass variance warning,Magnetic interference,Relocate compass,Keep electronics away from compass
+BAT-011,Battery,EKF divergence warning,IMU calibration error,Recalibrate IMU,Calibrate every 100 flights
+BAT-012,Battery,Sensor timeout detected,Loose connector,Reconnect sensor cable,Inspect connectors periodically
+BAT-013,Battery,Compass variance warning,Magnetic interference,Relocate compass,Keep electronics away from compass
+BAT-014,Battery,Unexpected Pixhawk reboot,Power supply fluctuation,Replace power module,Verify voltage before takeoff
+BAT-015,Battery,Unexpected Pixhawk reboot,Power supply fluctuation,Replace power module,Verify voltage before takeoff
+BAT-016,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly
+BAT-017,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly
+BAT-018,Battery,EKF divergence warning,IMU calibration error,Recalibrate IMU,Calibrate every 100 flights
+BAT-019,Battery,Unexpected Pixhawk reboot,Power supply fluctuation,Replace power module,Verify voltage before takeoff
+BAT-020,Battery,Altitude fluctuated by 5 meters,Barometer malfunction,Replace barometer,Inspect sensor monthly

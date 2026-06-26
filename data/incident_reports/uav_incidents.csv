@@ -1,0 +1,21 @@
+Incident_ID,Subsystem,Symptoms,Cause,Corrective_Action,Preventive_Action
+BAT-001,Battery,Rapid voltage drop during flight,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-002,Battery,Rapid voltage drop during flight,High internal resistance,Reduce payload weight,Monitor discharge current
+BAT-003,Battery,Battery swollen after charging,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-004,Battery,Flight duration reduced by 40%,Overcharging,Inspect battery terminals,Check battery health every 20 flights
+BAT-005,Battery,Battery swollen after charging,High internal resistance,Reduce payload weight,Check battery health every 20 flights
+BAT-006,Battery,Battery swollen after charging,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-007,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Use smart charger
+BAT-008,Battery,Battery swollen after charging,High internal resistance,Inspect battery terminals,Monitor discharge current
+BAT-009,Battery,Rapid voltage drop during flight,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-010,Battery,Battery temperature reached 60°C,Overcharging,Reduce payload weight,Balance battery every 5 cycles
+BAT-011,Battery,Battery temperature reached 60°C,Cell imbalance,Discard damaged battery,Use smart charger
+BAT-012,Battery,Flight duration reduced by 40%,High internal resistance,Reduce payload weight,Check battery health every 20 flights
+BAT-013,Battery,Battery temperature reached 60°C,High internal resistance,Discard damaged battery,Balance battery every 5 cycles
+BAT-014,Battery,Battery temperature reached 60°C,Overcharging,Inspect battery terminals,Check battery health every 20 flights
+BAT-015,Battery,Flight duration reduced by 40%,Cell imbalance,Reduce payload weight,Monitor discharge current
+BAT-016,Battery,Battery temperature reached 60°C,High internal resistance,Inspect battery terminals,Monitor discharge current
+BAT-017,Battery,Battery swollen after charging,Excessive current draw,Replace battery pack,Balance battery every 5 cycles
+BAT-018,Battery,Battery temperature reached 60°C,Excessive current draw,Discard damaged battery,Balance battery every 5 cycles
+BAT-019,Battery,Rapid voltage drop during flight,High internal resistance,Reduce payload weight,Check battery health every 20 flights
+BAT-020,Battery,Flight duration reduced by 40%,Cell imbalance,Reduce payload weight,Use smart charger

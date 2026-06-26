@@ -1,0 +1,21 @@
+Incident_ID,Subsystem,Symptoms,Cause,Corrective_Action,Preventive_Action
+BAT-001,Battery,Flight duration reduced by 40%,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-002,Battery,Battery swollen after charging,Overcharging,Discard damaged battery,Use smart charger
+BAT-003,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-004,Battery,Flight duration reduced by 40%,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-005,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-006,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-007,Battery,Flight duration reduced by 40%,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-008,Battery,Battery swollen after charging,Overcharging,Discard damaged battery,Use smart charger
+BAT-009,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-010,Battery,Flight duration reduced by 40%,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-011,Battery,Flight duration reduced by 40%,High internal resistance,Replace battery pack,Check battery health every 20 flights
+BAT-012,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-013,Battery,Rapid voltage drop during flight,Cell imbalance,Replace battery pack,Balance battery every 5 cycles
+BAT-014,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-015,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-016,Battery,Battery swollen after charging,Overcharging,Discard damaged battery,Use smart charger
+BAT-017,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-018,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-019,Battery,Battery temperature reached 60°C,Excessive current draw,Reduce payload weight,Monitor discharge current
+BAT-020,Battery,Battery swollen after charging,Overcharging,Discard damaged battery,Use smart charger
